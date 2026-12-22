@@ -1,0 +1,4 @@
+OPERATIONAL AMPLIFIER BASICS
+An operational amplifier (op-amp) is a high-gain differential voltage amplifier. Common schematic pins include non-inverting input (+), inverting input (-), output, and positive/negative supply pins. Actual pin numbers and supply requirements depend on the specific device datasheet.
+An op-amp may be used in open-loop comparator-like circuits or closed-loop amplifier, filter, oscillator and control circuits. The surrounding feedback network determines its behaviour. Do not infer the circuit function from the presence of an op-amp alone.
+Negative feedback commonly routes part of the output signal back to the inverting input. Positive feedback can create hysteresis or contribute to oscillation. Exact topology must be traced before making claims.

@@ -1,0 +1,6 @@
+SCHEMATIC COMPONENT REFERENCE GUIDE
+R followed by a number (R1, R2) conventionally identifies a resistor. Resistors limit current, divide voltage, set bias conditions and participate in feedback networks. A designator does not reveal the resistance value.
+C followed by a number (C1) conventionally identifies a capacitor. Capacitors store charge and may filter, couple, decouple or time signals. Their function depends on the circuit topology and value.
+U or IC followed by a number (U1) conventionally identifies an integrated circuit. It may be an operational amplifier, comparator, timer, logic device or another IC. The exact part number and pinout are needed to identify it.
+LED followed by a number (LED1) conventionally identifies a light-emitting diode. D followed by a number often identifies a diode; symbol inspection is needed to distinguish diode types.
+B or BAT followed by a number commonly identifies a battery or source. A nearby printed voltage may be a value, but OCR should be checked against the image.

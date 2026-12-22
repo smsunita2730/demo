@@ -1,0 +1,4 @@
+HOW TO READ TECHNICAL SCHEMATICS
+Read component reference designators and values, identify power and ground symbols, follow wires between symbol pins, and inspect junction dots. A line crossing is not necessarily a connection.
+OCR can misread small labels. A geometric image detector can find edges and regions but cannot reliably classify symbols without a trained model. Pin-to-pin connectivity requires symbol localization, pin detection, wire tracing and junction reasoning.
+Treat detected labels as candidates until visually verified. Distinguish image observations, retrieved reference information and engineering inferences in every report.

@@ -1,0 +1,4 @@
+BASIC SCHEMATIC TROUBLESHOOTING
+Before diagnosing a circuit, identify the exact component part numbers, values, supply rails, pin numbers, ground reference and intended operating conditions. Confirm wire junctions and distinguish crossings without junction dots from connected nodes.
+An LED not lighting may be caused by absent supply, reverse polarity, open wiring, a failed LED, an unsuitable current-limiting resistor, or a driver output that is not in the expected state. These are possibilities, not a diagnosis without measurements.
+Never probe energized circuits unless qualified and using appropriate safety procedures. Image-only analysis cannot establish that a circuit is safe to energize.
